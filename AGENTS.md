@@ -2,23 +2,14 @@
 
 ## Policy
 
-Org engineering policy is authoritative and lives in
-**[`FlowMatrix-AI/eng-governance`](https://github.com/FlowMatrix-AI/eng-governance)**.
-Read it rather than inferring the rules from surrounding code:
+Org engineering policy is authoritative. It lives in a private repository,
+and the org's global agent rule file, installed on every machine the org
+provisions, says where. Read it rather than inferring the rules from
+surrounding code.
 
-| Where | What |
-| --- | --- |
-| [`DECISIONS.md`](https://github.com/FlowMatrix-AI/eng-governance/blob/main/DECISIONS.md) | Ratified engineering decisions, with the date each was locked |
-| [`standards/`](https://github.com/FlowMatrix-AI/eng-governance/tree/main/standards) | Language, testing, security, dependencies, documentation |
-| [`process/`](https://github.com/FlowMatrix-AI/eng-governance/tree/main/process) | Ownership, code review, pull requests, releases, design reviews |
-| [`principles/`](https://github.com/FlowMatrix-AI/eng-governance/tree/main/principles) | Architecture and engineering principles |
-
-Anything this file does not state follows those. What it *does* state
+Anything this file does not state follows that policy. What it *does* state
 **overrides** org defaults for this repo — so say it here, rather than
 restating policy that already lives there and will drift from it.
-
-Cross-cutting technical documentation with no owning repo lives in
-[`technical-docs`](https://github.com/FlowMatrix-AI/technical-docs).
 
 ## Project
 
