@@ -234,7 +234,7 @@ jobs:
           retention-days: 7
 
   # Standardized org-wide required check: aggregates all CI jobs into a single
-  # status named `ok`. See FlowMatrix-AI/eng-governance for the convention.
+  # status named `ok`. See the org's governance policy for the convention.
   ok:
     name: ok
     needs: [validate, phpunit, smoke]
